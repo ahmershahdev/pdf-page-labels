@@ -42,7 +42,9 @@ and the destination.
 | Correct display **and** navigation on eligible pairs | Native metadata **14 / 52** | Extra text check **14 / 52** |
 | Verified navigation on those same pairs | Native metadata **42 / 52** | Extra text check **37 / 52** |
 
-The extra check required a unique whole-page text match before supplying a
+The last two rows cover 26 strings on pages with one visible number, each
+tested through LangChain PyMuPDFLoader and LlamaIndex PDFReader. The
+extra check required a unique whole-page text match before supplying a
 label and position. Only 19 NIST documents qualified, below the planned
 minimum of 20. The result is descriptive. With equal weight per document,
 joint success fell by 21.9 percentage points on arXiv and 34.2 on GovInfo.
