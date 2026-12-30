@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">One PDF page, three readings</title>
+  <desc id="desc">In this illustrative PDF, two preliminary pages come before numbering starts. The fifth page has catalog label 3 and printed number 3.</desc>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#274454"/>
+    </pattern>
+    <g id="sheet">
+      <rect width="110" height="150" rx="4" fill="#f8f7ee"/>
+      <path d="M16 23H76" stroke="#214a58" stroke-width="6"/>
+      <path d="M16 40H93M16 49H93M16 58H74M16 74H93M16 83H86M16 92H93M16 101H59" stroke="#9eafb0" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="960" height="300" rx="18" fill="#102b39"/>
+  <rect width="960" height="300" rx="18" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="42" y="46" font-weight="bold" fill="#a3c8d2" font-size="14" letter-spacing="2">EXAMPLE  /  TWO PRELIMINARY PAGES</text>
+    <g transform="translate(42 74)">
+      <use href="#sheet" opacity=".42"/>
+      <use href="#sheet" x="58" opacity=".64"/>
+      <use href="#sheet" x="116" opacity=".79"/>
+      <use href="#sheet" x="174" opacity=".9"/>
+      <rect x="227" y="-6" width="122" height="162" rx="9" fill="#57dcc5"/>
+      <use href="#sheet" x="233"/>
+      <rect x="249" y="69" width="74" height="18" rx="2" fill="#94e7d4" opacity=".75"/>
+      <circle cx="288" cy="131" r="13" fill="#ffd583"/>
+      <text x="288" y="137" font-family="Georgia, serif" font-size="20" font-weight="bold" fill="#122f3a" text-anchor="middle">3</text>
+      <path d="M0 170V178H113V170" fill="none" stroke="#89acb7" stroke-width="2"/>
+      <text x="56" y="201" fill="#c4d4d8" font-size="16" text-anchor="middle">Front matter</text>
+      <text x="288" y="201" fill="#70e6d0" font-size="17" text-anchor="middle" font-weight="bold">5th page</text>
+    </g>
+    <path d="M396 98H436L458 76H492" stroke="#60dfc8" stroke-width="2" fill="none"/>
+    <path d="M386 151H492" stroke="#b0d5e3" stroke-width="2" stroke-dasharray="6 5"/>
+    <path d="M348 205H436L458 226H492" stroke="#ffd583" stroke-width="2" fill="none"/>
+    <circle cx="492" cy="76" r="4" fill="#60dfc8"/>
+    <circle cx="492" cy="151" r="4" fill="#b0d5e3"/>
+    <circle cx="492" cy="226" r="4" fill="#ffd583"/>
+    <g fill="#f4f9f7" font-size="22" font-weight="bold">
+      <text x="516" y="73">Viewer position</text>
+      <text x="516" y="148">Catalog label</text>
+      <text x="516" y="223">Printed number</text>
+    </g>
+    <g fill="#bdd2db" font-size="16">
+      <text x="516" y="97">Where the page sits in the file</text>
+      <text x="516" y="172">What the PDF metadata says</text>
+      <text x="516" y="247">What the reader sees</text>
+    </g>
+    <g font-size="38" font-weight="bold" text-anchor="middle">
+      <text x="872" y="88" fill="#60dfc8">5</text>
+      <text x="872" y="163" fill="#b0d5e3">“3”</text>
+      <text x="872" y="238" fill="#ffd583">3</text>
+    </g>
+  </g>
+</svg>

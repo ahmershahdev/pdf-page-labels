@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+study/generated/
+*.zip
+*.pdf
+*.docx
+*.log
+.env
+.DS_Store
+Thumbs.db

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the archived version of the dataset when using these measurements or scripts."
+type: dataset
+title: "Page labels and citation navigation in PDF parsers and document loaders: Derived measurements and recalculation scripts"
+authors:
+  - given-names: Syed Ahmer
+    family-names: Shah
+    affiliation: Independent Researcher
+    orcid: "https://orcid.org/0009-0003-8008-8400"
+doi: 10.5281/zenodo.25797881
+date-released: "2026-12-30"
+version: "1.0.0"
+url: "https://zenodo.org/records/25797881"
+repository-code: "https://github.com/ahmershahdev/pdf-page-labels"
+keywords:
+  - PDF
+  - page labels
+  - software interoperability
+  - citation verification
+  - empirical software engineering
+license: CC-BY-4.0
