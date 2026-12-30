@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="title desc">
+  <title id="title">PDF page labels and citation navigation</title>
+  <desc id="desc">Quotation marks cut into a location pin on a stack of pages.</desc>
+  <rect x="2" y="2" width="236" height="236" rx="54" fill="#102b39" stroke="#316071" stroke-width="4"/>
+  <g transform="rotate(-16 116 128)">
+    <rect x="48" y="53" width="120" height="146" rx="14" fill="#309892" stroke="#102b39" stroke-width="6"/>
+  </g>
+  <g transform="rotate(-8 116 128)">
+    <rect x="61" y="44" width="120" height="148" rx="14" fill="#62e1c5" stroke="#102b39" stroke-width="6"/>
+  </g>
+  <path fill="#f9f8ec" stroke="#102b39" stroke-width="6" stroke-linejoin="round" d="M90 34h61l43 43v94a14 14 0 0 1-14 14H90a14 14 0 0 1-14-14V48a14 14 0 0 1 14-14Z"/>
+  <path fill="#ffd583" stroke="#102b39" stroke-linejoin="round" stroke-width="6" d="M151 34v30a13 13 0 0 0 13 13h30Z"/>
+  <g transform="translate(17 24) scale(.86)">
+  <path fill="#102b39" d="M135 159c-10-12-36-33-36-56a36 36 0 1 1 72 0c0 23-26 44-36 56Z"/>
+  <path fill="#62e1c5" d="M117 91h15v13l-9 13h-8l6-13h-4Zm22 0h15v13l-9 13h-8l6-13h-4Z"/>
+  </g>
+</svg>

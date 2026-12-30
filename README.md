@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/mark.svg" width="112" height="112" alt="A citation pin with quotation marks on a stack of PDF pages">
+</p>
+
 <h1 align="center">PDF page labels and citation navigation</h1>
 
 <p align="center">
@@ -107,4 +111,12 @@ use CC BY 4.0. The Python scripts use MIT. See the [license terms](LICENSE.md).
 
 For questions or corrections, [open an issue](https://github.com/ahmershahdev/pdf-page-labels/issues/new)
 with the release tag, the file or field involved and a minimal example.
-Omit private files and source passages.
+Omit private files and source passages. See the [contribution guide](CONTRIBUTING.md)
+for reproducible examples and the [security policy](SECURITY.md) for private reports.
+
+## Related research
+
+[Holiday Library Audit · Pakistan](https://github.com/ahmershahdev/holiday-library-audit-pakistan)
+compares three calendar libraries with official notices. Both studies ask
+when software preserves a value that readers rely on, from the number on a
+page to the date of a holiday.
